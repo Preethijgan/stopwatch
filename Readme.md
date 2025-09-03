@@ -142,5 +142,10 @@ To design and implement a Stopwatch Application using HTML, CSS, and JavaScript 
 
 ## Output:
 <img width="1919" height="1079" alt="Screenshot 2025-09-03 112127" src="https://github.com/user-attachments/assets/de25a0ee-84eb-45aa-ac10-1840507e1bb9" />
+<img width="1919" height="1079" alt="Screenshot 2025-09-03 122113" src="https://github.com/user-attachments/assets/613f367c-d10e-4844-856d-111e23ff6d38" />
+
+
+## Result:
+Hence, stopwatch using HTML, CSS and javascript implemented successfully.
 
 
